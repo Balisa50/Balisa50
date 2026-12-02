@@ -1,59 +1,65 @@
 ## Abdoulie Balisa
 
-Statistics at KNUST, from The Gambia. I build the model and the thing that
-serves it, because a result nobody can run is not finished.
+Final-year statistics student at KNUST, from The Gambia, and a Mastercard
+Foundation Scholar.
 
-Most of what is here is quantitative work with a working interface on top:
-mortality and credit risk, synthetic data, poverty measurement, and the
-occasional system that exists because I wanted it to exist.
+Many of the models used to make decisions in West Africa were built on data
+from somewhere else: mortality tables, credit scores, poverty maps. My work asks
+whether they still hold here. I test that on data the model has never seen,
+usually a whole country held out, report the result even when it goes against
+the hypothesis, and turn the methods that do hold up into working tools.
 
 ---
 
-### Work worth reading
+### Research
 
-**[nova](https://github.com/Balisa50/nova)** &middot; a Conditional Tabular GAN
-written from scratch in PyTorch. Mode-specific normalisation, a
-training-by-sampling conditional vector, and four independent validation
-metrics rather than a single score. Built because West African microfinance
-data cannot leave the institution that holds it, so the alternative to
-synthetic data is no data.
-
-**[life-insurance-risk](https://github.com/Balisa50/life-insurance-risk)** &middot;
-Gompertz-Makeham mortality with select and ultimate rates, lapse and death as
-competing decrements, Cox proportional hazards with the assumption tested
-rather than assumed, and Solvency II VaR. The README documents an error I made
-in the annuity factor and what it did to the premium.
-
-**[credit-risk-scorecard](https://github.com/Balisa50/credit-risk-scorecard)**
-&middot; weight of evidence binning, information value selection, and a Basel II
-points scorecard. It reports discrimination below the industry threshold and
-explains why the features cannot support better, because that is what the
-numbers say.
-
-**[ayat](https://github.com/Balisa50/ayat)** &middot; 6,236 Quranic verses
-embedded with sentence-transformers, reduced with UMAP, clustered with HDBSCAN,
-and rendered as a Three.js particle galaxy you can fly through and search.
+**[gambia-population-projection](https://github.com/Balisa50/gambia-population-projection)**
+&middot; an independent population projection for The Gambia to 2074, based on
+the 2024 census, with Bayesian and coherent Lee-Carter mortality models. Also
+the code for a working paper showing that reconstructed mortality series
+understate forecast uncertainty.
 
 **[gambia-poverty-transfer](https://github.com/Balisa50/gambia-poverty-transfer)**
 &middot; a pre-registered test of whether prediction intervals for satellite
-poverty estimates survive a national border. Twelve West African DHS surveys.
-Registered before the data was touched.
+poverty estimates hold across a national border, using twelve West African
+DHS surveys. None of the four hypotheses was supported, and the paper reports
+that in full.
 
-**[forge](https://github.com/Balisa50/forge)** &middot; an accountability lock
-screen that will not let you in until you have logged something real, with an
-examiner that reads your submitted source and holds a viva on it.
+**[cough-tb-invariance](https://github.com/Balisa50/cough-tb-invariance)**
+&middot; removing the recording site from cough-audio representations, tested on
+countries the model never saw. The site signal was removed; disease accuracy
+did not improve.
+
+### Applied work
+
+**[nova](https://github.com/Balisa50/nova)** &middot; synthetic financial data,
+generated from domain rules or learned from real records with a conditional
+tabular GAN written in PyTorch, and checked on four validation metrics.
+
+**[credit-risk-scorecard](https://github.com/Balisa50/credit-risk-scorecard)**
+&middot; a Basel II-style credit scorecard for West African microfinance,
+validated on a later group of loans. It reports results below production
+thresholds and explains why.
+
+**[life-insurance-risk](https://github.com/Balisa50/life-insurance-risk)**
+&middot; an actuarial risk model built from first principles on synthetic data:
+Gompertz-Makeham mortality, competing decrements, Cox proportional hazards and
+Monte Carlo value-at-risk.
+
+**[ayat](https://github.com/Balisa50/ayat)** &middot; an interactive map of the
+Qur'an's 6,236 verses, arranged by meaning, searchable in plain language in the
+browser.
 
 ---
 
 ### How I work
 
-Assumptions get stated. Weak results get published with the reason they are
-weak. Where a repository has tests, they check identities that must hold rather
-than the numbers today's run happened to produce, and where it has CI, the CI
-can actually fail.
+Assumptions are stated. Weak results are published with the reason they are
+weak. Where a repository has tests, they check properties that must hold rather
+than the numbers a particular run produced.
 
-Python, R, SQL, TypeScript. PyTorch, scikit-learn, lifelines, FastAPI, Next.js,
-Prisma, Docker.
+Python, R, SQL, TypeScript. PyMC, PyTorch, scikit-learn, lifelines, FastAPI,
+Next.js.
 
 [balisa50.github.io](https://balisa50.github.io) &middot;
-[abalisa@st.knust.edu.gh](mailto:abalisa@st.knust.edu.gh)
+[abdouliebalisa904@gmail.com](mailto:abdouliebalisa904@gmail.com)
